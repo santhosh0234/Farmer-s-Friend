@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farmer's Friend</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<h1>Farmer's Friend</h1>
+<p>Your guide for better farming practices</p>
+<select id="languageSelector">
+<option value="en">English</option>
+<option value="te">Telugu</option>
+<option value="hi">Hindi</option>
+</select>
+</header>
+<div class="container">
+<div id="cropInfo">
+<h2 id="cropTitle">Crop Information</h2>
+<p id="cropDescription">Select a crop to get detailed information.</p>
+<label for="cropSelector">Choose a crop:</label>
+<select id="cropSelector" onchange="updateCropInfo()">
+<option value="rice">Rice</option>
+<option value="wheat">Wheat</option>
+<option value="corn">Corn</option>
+</select>
+</div>
+<div id="soilInfo">
+<h2 id="soilTitle">Soil Information</h2>
+<p id="soilDescription">Learn about soil types for your selected crop.</p>
+</div>
+<div id="waterInfo">
+<h2 id="waterTitle">Water Management</h2>
+<p id="waterDescription">Understand how to manage water levels for optimal growth.</p>
+</div>
+<div id="techniquesInfo">
+<h2 id="techniquesTitle">Modern Farming Techniques</h2>
+<p id="techniquesDescription">Discover the latest techniques for increasing crop yield and sustainability.</p>
+<div class="technique">
+<span class="emoji">  </span>
+<p>Drip Irrigation: A water-efficient method for watering crops, reducing water usage and promoting healthier plants.</p>
+</div>
+<div class="technique">
+<span class="emoji">ˆ_□   </span>
+<p>Precision Farming: Using technology and data to optimize crop yields and reduce resource wastage.</p>
+</div>
+<div class="technique">
+<span class="emoji"> ç</span>
+<p>Organic Fertilizers: Natural fertilizers that help improve soil health and promote sustainable farming practices.</p>
+</div>
+<div class="technique">
+<span class="emoji">.•·• , ↑  </span>
+<p>Pest Management: Integrated pest management (IPM) techniques that focus on reducing chemical pesticide use and promoting natural pest control.</p>
+</div>
+</div>
+</div>
+<footer>
+<p>Farmers Friend - Empowering Farmers for a Better Future</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
