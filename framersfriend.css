@@ -1,0 +1,45 @@
+body {
+font-family: Arial, sans-serif; background-color: #f4f4f9; margin: 0;
+padding: 0;
+}
+header {
+background-color: #4CAF50; color: white;
+text-align: center; padding: 20px;
+}
+header h1 { margin: 0;
+ 
+}
+header select { margin-top: 10px; padding: 5px; font-size: 16px;
+}
+.container { padding: 20px; display: flex;
+flex-direction: column; gap: 20px;
+}
+h2 {
+color: #333;
+}
+label {
+font-weight: bold; margin-top: 10px;
+} 
+select {
+padding: 8px; font-size: 16px; margin-top: 10px;
+}
+footer {
+background-color: #4CAF50; color: white;
+text-align: center; padding: 10px; position: fixed; bottom: 0;
+width: 100%;
+}
+#cropInfo, #soilInfo, #waterInfo, #techniquesInfo { background-color: white;
+padding: 20px; border-radius: 8px;
+box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.technique {
+display: flex; gap: 15px;
+margin-bottom: 20px;
+}
+.emoji {
+font-size: 40px; margin-right: 10px;
+}
+.technique p { flex: 1; padding: 10px;
+background-color: #f8f8f8; border-radius: 8px;
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
